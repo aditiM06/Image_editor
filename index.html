@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Editor</title>
+</head>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/icons/Document/file-image-line.svg">
+<link rel="styleSheet" href="theme.css">
+<link rel="styleSheet" href="styles.css">
+<body>
+<main>
+    <section>
+    <div class="left">
+        <!-- Buttons -->
+        <div class="left-nav">
+            <label class="btn" for="image-input">
+                Choose image 
+                <input type="file" id="image-input" accept="image/*" hidden>
+            </label>
+            <button class="btn" id="reset-btn">Reset</button>
+            <button class="btn" id="download-btn">Download</button>    
+        </div>
+        <div class="img-holder">file-image-line
+
+        </div>
+    </div>
+    
+    <div class="right">
+        <div class="filter-container">
+            <!-- <div class="filter">
+                <p>Brightness</p>
+                <input type="range">
+            </div> -->
+        </div>
+    </div>
+</section>
+</main>
+<script src="script.js"></script> 
+</body>
+</html>
